@@ -1,0 +1,5 @@
+{
+  "name": "Calculatrice Pro Mada",
+  "description": "Une calculatrice mobile-first, hors ligne, avec modes standard et scientifique, historique local et support multilingue (FR/MG).",
+  "requestFramePermissions": []
+}
